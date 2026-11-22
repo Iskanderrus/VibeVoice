@@ -159,7 +159,21 @@ Per-scene shifts chosen with method C: scene 1 seed 18430 at 1.5, scene 2 seed 1
 
 An earlier episode mixing the four per-scene picks from different seeds (`…episode-selected-methodC.wav`, sha256 `d5d1925041548748c23b5e01ced1522cd672d9e5da18368c971e6a291440a502`, 106.8 s) was **not what the operator wanted** and is superseded. **The operator's only candidates are seed 18429 at 1.8 and seed 18428 at 1.8.**
 
-**Whole-piece comparison** (`scripts/whole_piece.py`): the two candidate seeds generated as ONE take each (all 25 turns) instead of per scene, with the same recipe, to compare against the per-scene episodes. Seed 18428 started at 23:53:10 (expected about 18–30 minutes, no pauses at the time of writing). The operator asked to pause after it and continue the next morning, so the orchestrator was stopped and **seed 18429 has not been started**. Quality results and the method-C 1.8-semitone versions are pending and will be appended.
+**Whole-piece comparison** (`scripts/whole_piece.py`): the two candidate seeds generated as ONE take each (all 25 turns) instead of per scene, with the same recipe, to compare against the per-scene episodes. Seed 18428 started at 23:53:10 (expected about 18–30 minutes, no pauses at the time of writing). The operator asked to pause after it and continue the next morning, so the orchestrator was stopped and **seed 18429 has not been started**.
+
+Seed 18428 completed (raw 88.7 s, no pauses, critical stops 0). Seed 18429 was then run as a whole piece on 2026-11-23 (job `vv-whole-seed18429-20261123-000321`, same script, guidance 1.6, boost off, RED = Frank, BLUE = Carter): 85.7 s raw, no thermal pauses and no critical stops. Method-C listening copies were made from the raw takes at 1.2, 1.5 and 1.8 semitones (`asetrate=24000·r, aresample=24000, atempo=1/r`, then `loudnorm=I=-16:TP=-1.5:LRA=11`).
+
+| Whole-piece file (in `~/.local/share/stickman-vibevoice/output/`) | Length | SHA-256 |
+|---|---|---|
+| `vv-whole-seed18428-20261119-235310-down1.5st-C-resample-atempo-ln16.wav` | 88.7 s | `02673535…` |
+| `vv-whole-seed18429-20261123-000321-down1.5st-C-resample-atempo-ln16.wav` | 85.7 s | `be1966b8…` |
+| `vv-whole-seed18429-20261123-000321-down1.2st-C-resample-atempo-ln16.wav` | 85.7 s | `29ab786b…` |
+| `vv-whole-seed18429-20261123-000321-down1.8st-C-resample-atempo-ln16.wav` | 85.7 s | `5b67e2c1…` |
+| `vv-whole-seed18429-20261123-000321.wav` (raw) | 85.7 s | `a772ef74…` |
+
+**Operator listening result (whole-piece):** the two favourites are seed 18428 at 1.5 (method C) and seed 18429 at 1.5 (method C). The seed 18429 1.5 take was rated "very good". The 1.2 and 1.8 whole-piece copies for seed 18429 and the seed 18428 1.8 copy have not been rated. The per-seed episodes above (seed 18429 at 1.8 and seed 18428 at 1.8) remain on the candidate list from earlier listening; this shortlist is not a final choice.
+
+Not established: whether whole-piece takes sound better than the per-scene episodes (the comparison is by ear and still open); whether the 1.5 choice holds for the other scenes' takes; the joins in the per-seed episodes.
 
 ## 6. Source and runs on record
 
